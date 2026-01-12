@@ -1,0 +1,20 @@
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# App Specific
+voti/*
+!voti/.keep
+inseriti/*
+!inseriti/.keep
+
+# Env
+.env.local
+.env
